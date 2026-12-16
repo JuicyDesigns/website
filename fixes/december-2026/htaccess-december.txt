@@ -1,0 +1,32 @@
+# December 2026 audit - .htaccess additions (LiteSpeed honours Apache syntax)
+# Put ABOVE the "# BEGIN WordPress" block. Add ONE line at a time and curl-test each (commands at the bottom).
+
+# 1. llm.txt -> llms.txt (spec prefers a 301; /llm.txt is currently 404 live)
+Redirect 301 /llm.txt /llms.txt
+
+# 2. Near-duplicate blog posts -> keep the stronger URL (CONFIRM the target in
+#    duplicate-pages-consolidation.csv before enabling; delete the lines you do not want).
+Redirect 301 /blog/digital-marketing-south-africa-guide/ /blog/digital-marketing-in-south-africa-a-2026-guide/
+Redirect 301 /blog/retail-digital-marketing-best-practices-for-2026/ /blog/retail-digital-marketing-best-practices-2026/
+Redirect 301 /blog/what-is-paid-search-advertising-a-clear-guide/ /blog/what-is-paid-search-advertising/
+
+# 3. Alias URLs that already canonicalise to a sibling (they return 200 today, which is
+#    duplicate content; a 301 matches the canonical you already declared)
+Redirect 301 /glossary/cost-per-acquisition/ /glossary/cpa/
+Redirect 301 /glossary/cost-per-click/ /glossary/cpc/
+Redirect 301 /glossary/pay-per-click/ /glossary/ppc/
+Redirect 301 /glossary/return-on-ad-spend/ /glossary/roas/
+Redirect 301 /services/answer-engine-optimisation-pretoria/ /services/aeo-optimisation-pretoria/
+Redirect 301 /services/generative-engine-optimisation-pretoria/ /services/geo-optimisation-pretoria/
+
+# 4. Security headers (needs mod_headers; the live CSP currently allows 'unsafe-inline' scripts,
+#    tightening that needs a nonce strategy and is NOT included here)
+<IfModule mod_headers.c>
+Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()"
+</IfModule>
+
+# Verify (each should print the expected status):
+#   curl -sI https://www.juicydesigns.co.za/llm.txt | head -3                       -> 301 to /llms.txt
+#   curl -sI https://www.juicydesigns.co.za/glossary/cost-per-click/ | head -3      -> 301 to /glossary/cpc/
+#   curl -sI https://www.juicydesigns.co.za/ | grep -i permissions-policy
+# Also change every internal link that still points at the redirected URLs (see orphan-and-link-fixes.md).
