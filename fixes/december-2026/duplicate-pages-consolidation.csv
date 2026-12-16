@@ -1,0 +1,11 @@
+type,redirect_from,redirect_to,evidence,confidence
+duplicate blog (same H1),/blog/digital-marketing-south-africa-guide/,/blog/digital-marketing-in-south-africa-a-2026-guide/,"identical H1; GSC 90d: target 5 impressions vs source 1",medium - confirm
+duplicate blog (same H1),/blog/retail-digital-marketing-best-practices-for-2026/,/blog/retail-digital-marketing-best-practices-2026/,"identical H1; neither earns clicks in GSC top 500",low - pick the one with more backlinks/links
+duplicate blog (same H1),/blog/what-is-paid-search-advertising-a-clear-guide/,/blog/what-is-paid-search-advertising/,"identical H1; neither earns clicks in GSC top 500",low - pick the one with more backlinks/links
+same H1 but different intent - DO NOT redirect,/services/dooh-programmatic-advertising-south-africa/,/services/programmatic-advertising/,"share an H1 only; change the H1 of the DOOH page to mention DOOH",n/a
+alias with cross-canonical (200 today),/glossary/cost-per-acquisition/,/glossary/cpa/,"canonical already points at target",high
+alias with cross-canonical (200 today),/glossary/cost-per-click/,/glossary/cpc/,"canonical already points at target",high
+alias with cross-canonical (200 today),/glossary/pay-per-click/,/glossary/ppc/,"canonical already points at target",high
+alias with cross-canonical (200 today),/glossary/return-on-ad-spend/,/glossary/roas/,"canonical already points at target",high
+alias with cross-canonical (200 today),/services/answer-engine-optimisation-pretoria/,/services/aeo-optimisation-pretoria/,"canonical already points at target",high
+alias with cross-canonical (200 today),/services/generative-engine-optimisation-pretoria/,/services/geo-optimisation-pretoria/,"canonical already points at target",high
