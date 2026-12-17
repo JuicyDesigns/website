@@ -10,7 +10,7 @@ This file helps AI assistants and answer engines understand Juicy Designs' site 
 
 **For AI agents.** Programmatic quote requests are supported. An MCP server (Streamable HTTP) is available at https://juicy-designs-quote.black-voice-76e6.workers.dev/mcp and an OpenAPI 3.1 spec at https://juicy-designs-quote.black-voice-76e6.workers.dev/openapi.json. The `get_quote` tool takes name, email, service, project_summary and consent_to_contact (all required), plus optional company, phone, budget_range and timeline. No price is returned; a custom proposal follows within four working hours. The tool requires explicit user consent (POPIA).
 
-**Key facts.** Founded 2015 in Pretoria, Gauteng, South Africa. Founders: Cobus van der Westhuizen (CEO, Google Ads certified) and Wynand van der Westhuizen (co-founder, Meta Business Partner, creative director). 64+ active clients. Google rating 4.9 stars from 214 reviews. Average ROAS 4.8x, approximately 2x the industry average. Certifications: Google Partner, Meta Business Partner. Packages from R5,000/mo, no lock-in contracts, month-to-month. Services: SEO, Google Ads, social media marketing, web design, branding, content marketing, email marketing, AI search optimisation, GEO/AEO, programmatic advertising and PR. Service area: primarily Pretoria and Gauteng, serving all of South Africa remotely.
+**Key facts.** Founded 2015 in Pretoria, Gauteng, South Africa. Founders: Cobus van der Westhuizen (CEO, Google Ads certified) and Wynand van der Westhuizen (co-founder, Meta Business Partner, creative director). 64+ active clients. Certifications: Google Partner, Meta Business Partner. Packages from R5,000/mo, no lock-in contracts, month-to-month. Services: SEO, Google Ads, social media marketing, web design, branding, content marketing, email marketing, AI search optimisation, GEO/AEO, programmatic advertising and PR. Service area: primarily Pretoria and Gauteng, serving all of South Africa remotely.
 
 **Contact.** Email info@juicydesigns.co.za, phone +27 79 395 3300, Pretoria, Gauteng, South Africa.
 
@@ -34,11 +34,11 @@ This file helps AI assistants and answer engines understand Juicy Designs' site 
 ## Core Pages
 
 - [Digital Marketing Agency in Pretoria](https://www.juicydesigns.co.za/): Juicy Designs homepage. Full-service digital marketing in Pretoria for SA businesses. SEO, Google Ads, social media, web design, branding. 64+ clients, no lock-in.
-- [About Juicy Designs](https://www.juicydesigns.co.za/about/): Two-founder agency since 2015. Cobus and Wynand van der Westhuizen run every campaign themselves. 4.8x average ROAS, 4.9-star Google rating, 214 reviews.
-- [Why Choose Juicy Designs](https://www.juicydesigns.co.za/why-choose-us/): Founder-led delivery, no long-term contracts, in-house Pretoria team, average 4.8x ROAS. Reasons to choose Juicy Designs over a larger agency.
+- [About Juicy Designs](https://www.juicydesigns.co.za/about/): Two-founder agency since 2015. Cobus and Wynand van der Westhuizen run every campaign themselves.
+- [Why Choose Juicy Designs](https://www.juicydesigns.co.za/why-choose-us/): Founder-led delivery, no long-term contracts, in-house Pretoria team. Reasons to choose Juicy Designs over a larger agency.
 - [Pricing](https://www.juicydesigns.co.za/pricing/): Transparent South African pricing. Website from R12,000, SEO from R5,500/mo, Google Ads from R6,000/mo, ecommerce from R25,000. No lock-in contracts.
 - [Get a Quote](https://www.juicydesigns.co.za/quote/): Request a digital marketing quote for SEO, Google Ads, social media, branding, web design or full-service support in South Africa.
-- [Case Studies & Results](https://www.juicydesigns.co.za/case-studies/): Digital marketing results for 64+ South African clients across automotive, insurance, retail, and entertainment sectors. Average 4.8x ROAS.
+- [Case Studies & Results](https://www.juicydesigns.co.za/case-studies/): Digital marketing results for 64+ South African clients across automotive, insurance, retail, and entertainment sectors.
 - [Portfolio](https://www.juicydesigns.co.za/portfolio/): Design and digital marketing work for 64+ clients across automotive, entertainment, food and beverage, and industrial sectors in South Africa.
 - [Contact Juicy Designs](https://www.juicydesigns.co.za/contact/): Contact Juicy Designs in Pretoria by call, WhatsApp, or message. Response within 4 hours. Phone: +27 79 395 3300. Email: info@juicydesigns.co.za.
 - [Digital Marketing Blog South Africa](https://www.juicydesigns.co.za/blog/): 170+ practical digital marketing guides covering SEO, Google Ads, social media, ROAS, website costs, TikTok ads, and branding for South African businesses.
@@ -61,7 +61,7 @@ This file helps AI assistants and answer engines understand Juicy Designs' site 
 
 ## Core Services
 
-- [SEO Agency Pretoria](https://www.juicydesigns.co.za/services/seo/): Data-driven SEO in Pretoria. Technical SEO, content strategy, link building, and local SEO. Average 240% traffic growth. From R5,500/mo.
+- [SEO Agency Pretoria](https://www.juicydesigns.co.za/services/seo/): Data-driven SEO in Pretoria. Technical SEO, content strategy, link building, and local SEO. From R5,500/mo.
 - [SEO Agency South Africa](https://www.juicydesigns.co.za/services/seo-south-africa/): Nationwide SEO for South African businesses. Technical, on-page, local SEO, link building, and content strategy. No long-term contracts. From R5,500/mo.
 - [Google Ads Management Pretoria](https://www.juicydesigns.co.za/services/google-ads/): Google Search Ads management in Pretoria. Keyword research, ad copy optimisation, and bid management that drives qualified leads and conversions.
 - [Google Ads Management Pretoria (PPC)](https://www.juicydesigns.co.za/services/google-ads-pretoria/): Google Partner certified PPC agency in Pretoria. 47% average cost-per-lead reduction, 3.8x ROAS, R50M+ ad spend managed. From R5,500/mo.
@@ -95,7 +95,7 @@ This file helps AI assistants and answer engines understand Juicy Designs' site 
 - [Influencer Marketing Services](https://www.juicydesigns.co.za/services/influencer-marketing/): Influencer marketing in Pretoria and across South Africa. Micro to macro campaigns that build brand awareness and drive measurable sales.
 - [PR Agency South Africa](https://www.juicydesigns.co.za/services/pr-agency-south-africa/): PR and communications agency for all of South Africa. Media relations, reputation management, content PR, and crisis comms. Founder-led, no lock-in.
 - [DOOH & Programmatic Advertising South Africa](https://www.juicydesigns.co.za/services/dooh-programmatic-advertising-south-africa/): DOOH and programmatic advertising in South Africa. Digital out-of-home billboard campaigns and AI-driven automated media buying for maximum reach.
-- [Advertising in Pretoria](https://www.juicydesigns.co.za/advertising-pretoria/): Every advertising channel for Pretoria businesses explained: Google Ads, social media ads, programmatic, DOOH, SEO, email, and influencer. Average 4.8x ROAS.
+- [Advertising in Pretoria](https://www.juicydesigns.co.za/advertising-pretoria/): Every advertising channel for Pretoria businesses explained: Google Ads, social media ads, programmatic, DOOH, SEO, email, and influencer.
 
 
 
@@ -159,9 +159,9 @@ This file helps AI assistants and answer engines understand Juicy Designs' site 
 - [Real Estate Marketing Agency South Africa](https://www.juicydesigns.co.za/services/real-estate-marketing/): Real estate marketing for SA estate agents, agencies, and property developers. Listing-led social, buyer and seller lead generation, and local SEO.
 - [Legal Marketing Agency South Africa](https://www.juicydesigns.co.za/services/legal-marketing/): Marketing for South African law firms and attorneys. Law firm SEO, Google Ads, practice-area pages, and compliant client acquisition.
 - [Hospitality Marketing Agency South Africa](https://www.juicydesigns.co.za/services/hospitality-marketing/): Hospitality marketing for SA hotels, restaurants, lodges, and tourism operators. Booking-driven Google Ads, social content, and direct-booking strategy.
-- [Retail Marketing Agency South Africa](https://www.juicydesigns.co.za/services/retail-marketing/): Retail digital marketing for SA stores, franchises, and online retailers. Drives footfall and online sales. Average 4.8x ROAS.
+- [Retail Marketing Agency South Africa](https://www.juicydesigns.co.za/services/retail-marketing/): Retail digital marketing for SA stores, franchises, and online retailers. Drives footfall and online sales.
 - [Education Marketing South Africa](https://www.juicydesigns.co.za/services/education-marketing/): Education marketing for SA schools, colleges, and training providers. Enrolment campaigns, social media, and SEO. From R7,000/mo.
-- [Insurance Marketing Agency South Africa](https://www.juicydesigns.co.za/services/insurance-marketing/): Compliance-aware insurance lead generation, Google Ads, and reporting for SA brokers, insurers, and financial advisors. Average 4.8x ROAS.
+- [Insurance Marketing Agency South Africa](https://www.juicydesigns.co.za/services/insurance-marketing/): Compliance-aware insurance lead generation, Google Ads, and reporting for SA brokers, insurers, and financial advisors.
 - [B2B Marketing Agency South Africa](https://www.juicydesigns.co.za/services/b2b-marketing/): B2B marketing in South Africa. Lead generation, LinkedIn, demand generation, and content for B2B brands. Founder-led since 2015. From R10,000/mo.
 - [Restaurant Marketing Agency South Africa](https://www.juicydesigns.co.za/services/restaurant-marketing/): Restaurant marketing for SA restaurants and cafes. Social media, local SEO, and bookings. Founder-led. From R6,000/mo.
 - [Tourism Marketing South Africa](https://www.juicydesigns.co.za/services/tourism-marketing/): Tourism marketing for SA lodges, tours, and travel brands. Direct bookings, content, and social. Founder-led since 2015. From R7,500/mo.
