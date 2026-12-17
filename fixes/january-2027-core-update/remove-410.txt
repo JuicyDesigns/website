@@ -1,0 +1,5 @@
+# Competitor-alternatives posts: return 410 Gone (taken down). Reversible: delete the rule.
+/blog/company-informationservicegovuk-alternatives/
+/blog/ecatonline-co-za-alternatives-5-agencies/
+/blog/juanq-co-za-alternatives-3-digital-marketing-agencies/
+/blog/pinterest-com-alternatives-4-agencies/

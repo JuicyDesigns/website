@@ -1,0 +1,18 @@
+# January 2027 core update fixes for juicydesigns.co.za (prepared 17 Dec 2026)
+# Paste near the TOP of public_html/.htaccess, above any CMS rewrite block.
+# Works on LiteSpeed/Apache whatever CMS renders the pages. Reversible: delete this block.
+
+# 1. Take down the four competitor-alternatives posts (410 Gone)
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^blog/(company-informationservicegovuk-alternatives|ecatonline-co-za-alternatives-5-agencies|juanq-co-za-alternatives-3-digital-marketing-agencies|pinterest-com-alternatives-4-agencies)/?$ - [G,L]
+</IfModule>
+
+# 2. Noindex, follow the 45 self-ranked agency-list posts (see noindex-agency-lists.txt)
+SetEnvIf Request_URI "^/blog/(best-advertising-agencies-south-africa-2026|best-content-marketing-agencies-south-africa-2026|best-content-production-agencies-ecommerce-south-africa|best-content-production-agencies-johannesburg-2026|best-content-production-agencies-pretoria-2026|best-content-production-agencies-property-marketing-sa|best-content-production-agency-cape-town|best-digital-campaign-agencies-cape-town-2026|best-digital-campaign-agencies-johannesburg-2026|best-digital-campaign-agencies-pretoria-2026|best-digital-campaign-agencies-south-africa-2026|best-digital-marketing-agencies-cape-town-2026)/?$" JD_NOINDEX_LIST=1
+SetEnvIf Request_URI "^/blog/(best-digital-marketing-agencies-durban-2026|best-digital-marketing-agencies-ecommerce-south-africa|best-digital-marketing-agencies-johannesburg-2026|best-digital-marketing-agencies-pretoria-2026|best-digital-marketing-agencies-south-africa-2026|best-digital-marketing-agencies-startups-south-africa|best-digital-marketing-agency-hospitality-cape-town|best-digital-marketing-agency-hospitality-johannesburg|best-digital-marketing-agency-hospitality-pretoria|best-digital-marketing-agency-property-south-africa|best-digital-marketing-agency-retail-brands-sa|best-paid-media-agencies-cape-town-2026)/?$" JD_NOINDEX_LIST=1
+SetEnvIf Request_URI "^/blog/(best-paid-media-agencies-johannesburg-2026|best-paid-media-agencies-south-africa-2026|best-paid-media-agency-financial-services-sa|best-paid-media-agency-medical-services-south-africa|best-paid-media-agency-retail-ecommerce-cape-town|best-sa-agencies-test-optimise-campaigns|best-seo-agencies-cape-town-2026|best-seo-agencies-johannesburg-2026|best-seo-agencies-medical-practices-south-africa|best-seo-agencies-pretoria-2026|best-seo-agencies-property-developers-south-africa|best-seo-agency-ecommerce-cape-town)/?$" JD_NOINDEX_LIST=1
+SetEnvIf Request_URI "^/blog/(best-seo-agency-ecommerce-johannesburg|best-seo-agency-ecommerce-pretoria|best-seo-agency-law-firms-south-africa|best-social-media-agencies-johannesburg-2026|best-social-media-agencies-pretoria-2026|best-social-media-agencies-property-companies-sa|best-social-media-agencies-south-africa-2026|best-web-design-branding-agencies-south-africa|best-web-design-companies-cape-town-small-business)/?$" JD_NOINDEX_LIST=1
+<IfModule mod_headers.c>
+Header always set X-Robots-Tag "noindex, follow" env=JD_NOINDEX_LIST
+</IfModule>
